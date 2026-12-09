@@ -1,0 +1,1 @@
+console.log('FocusFlow loaded'); // Logic already embedded in previewHtml for single-file portability
